@@ -1,0 +1,163 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Mahalle İmparatorluğu</title>
+<style>
+:root{--bg:#dfeccd;--card:#fffdf4;--ink:#23351f;--main:#2f6b3c;--sun:#f2b632}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px system-ui,sans-serif;padding:env(safe-area-inset-top) 0 90px}
+header{background:var(--main);color:#fff;padding:12px;display:flex;justify-content:space-between;gap:8px;border-bottom:6px solid var(--sun)}
+main{max-width:520px;margin:auto;padding:12px}h2{margin:6px 0 12px}
+.r{background:var(--card);border-radius:10px;padding:10px;margin:8px 0;display:flex;justify-content:space-between;align-items:center;gap:8px}
+button{background:var(--main);color:#fff;border:0;border-radius:8px;padding:10px 14px;font:inherit;font-weight:700}
+input{width:100%;padding:12px;margin:5px 0;border:2px solid var(--main);border-radius:8px;font:inherit}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--card);padding:6px 4px calc(6px + env(safe-area-inset-bottom));gap:3px}
+nav button{flex:1;padding:10px 0;font-size:12px}nav .on{background:var(--sun);color:var(--ink)}
+#msgs{height:50vh;overflow:auto;background:var(--card);border-radius:10px;padding:8px}
+.pic{display:block;width:96px;height:68px;border-radius:8px;flex:none}.item{display:flex;align-items:center;gap:10px}
+.stall{height:46px;border-radius:12px 12px 22px 22px;background:repeating-linear-gradient(90deg,#d8452f 0 28px,#fff8e7 28px 56px);display:flex;align-items:center;justify-content:center}.stall b{background:var(--ink);color:#fff;padding:3px 14px;border-radius:6px}
+.ad{display:flex;gap:10px;background:#fff;border-radius:10px;padding:8px;margin:8px 0;color:#1d2430}.ad .pic{width:112px;height:80px}.ad b{display:block}.ad small{display:block;color:#5c6672}.fiyat{color:#1257a8;font-size:19px;font-weight:800}.alt{background:#dcf3e3;color:#17663a;border-radius:6px;padding:2px 6px;font-size:12px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.tiles button{background:var(--card);color:var(--ink);padding:14px 4px;font-size:13px}.tiles i{display:block;font-size:34px;font-style:normal}.hero{width:100%;border-radius:12px;margin-bottom:10px}header{background:#f7cf1d;color:#1f1b0a;border-color:#1f1b0a}
+:root{--bg:#efe7d6;--card:#fffaf0;--ink:#241f16;--main:#1f4f8f;--sun:#f7cf1d}
+header{align-items:center;position:sticky;top:env(safe-area-inset-top);z-index:5;box-shadow:0 3px 10px #0003}#top{background:#fff8d5;border-radius:20px;padding:5px 12px;font-weight:800}
+button{box-shadow:0 3px 0 #0004}button:active{transform:translateY(2px);box-shadow:none}.hero{display:block;box-shadow:0 6px 16px #0004}
+.r,.ad{border:1px solid #e5d8b8;box-shadow:0 3px 8px #00000014}.tiles button{border:1px solid #e0cf9f;border-radius:14px;padding:8px 4px}.tiles .pic{width:100%;height:auto;margin-bottom:4px}.tiles i{display:block;font-size:38px;line-height:62px}.tiles b{display:block}
+.ad{align-items:center;border-radius:14px}.ad .pic{width:128px;height:92px}
+#nav{display:none!important}body{padding-bottom:20px}#back{padding:6px 12px}
+:root{--bg:#10233f;--card:#fff8e8;--ink:#14233b;--main:#138a5b;--sun:#ffc83d}
+body{background:radial-gradient(circle at 50% 0,#294f86,#10233f 60%) fixed;font-family:'Baloo 2',system-ui,sans-serif}
+main{color:#fff}.r,.ad,.tiles button,#msgs{color:var(--ink);background:linear-gradient(#fffdf6,#f6e9c8)}
+header{background:linear-gradient(#ffd85c,#f5ad1e);border-bottom:4px solid #9a5b00}
+button{background:linear-gradient(#22b57a,#0f7a4e);box-shadow:0 4px 0 #07492e}
+.tiles button{box-shadow:0 5px 0 #b88a2e;border:2px solid #ffd873;font-size:15px}
+.lvl{display:flex;justify-content:space-between;background:#0008;border:1px solid #ffc83d;border-radius:30px;padding:8px 14px;margin-bottom:12px;font-size:14px}
+select{width:100%;padding:12px;margin:8px 0;border-radius:10px;font:inherit}.hero{border:3px solid #ffc83d;border-radius:18px;margin-bottom:10px}
+.r small,.ad small{color:#5c6672}
+</style>
+<svg width="0" height="0" style="position:absolute"><linearGradient id="sky" x2="0" y2="1"><stop offset="0" stop-color="#6a78c8" stop-opacity="1"/><stop offset="0.55" stop-color="#f59a7a" stop-opacity="1"/><stop offset="1" stop-color="#ffd9a0" stop-opacity="1"/></linearGradient><linearGradient id="shine" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.4"/></linearGradient><linearGradient id="glass" x2="0" y2="1"><stop offset="0" stop-color="#e6f7ff" stop-opacity="1"/><stop offset="1" stop-color="#3f6f99" stop-opacity="1"/></linearGradient><linearGradient id="metal" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#8b929c" stop-opacity="1"/></linearGradient><linearGradient id="lamp" x2="0" y2="1"><stop offset="0" stop-color="#fff2b8" stop-opacity="1"/><stop offset="1" stop-color="#f0a93a" stop-opacity="1"/></linearGradient></svg><header><button id="back" hidden onclick="show('ana')">‹ Menü</button><b>🏘️ Mahalle İmparatorluğu</b><span id="top"></span></header><main id="app">Yükleniyor…</main><nav id="nav" hidden></nav>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script>
+const URL_='https://extskdkukpkefozjbqhu.supabase.co';
+const KEY='sb_publishable_thfa2Whp-HML_vjqPssI3g_kUX0jgW-';
+const $=id=>document.getElementById(id),f=n=>Math.floor(n).toLocaleString('tr')+' ₺';
+const esc=s=>String(s).replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
+const FARM=[['tavuk','🐔 Tavuk',600,15],['keci','🐐 Keçi',2000,40],['inek','🐄 İnek',8000,150],['odun','🪓 Odunculuk',30000,500],['fabrika','🏭 Fabrika',200000,3000],['maden','⛏️ Maden',1000000,14000]];
+const SHOP=[['moto','Yıldırım 125',25000,'moto','#d8452f',2016,48200,'Benzin',6],['moto2','Poyraz 600',90000,'moto','#33414f',2019,21500,'Benzin',4],
+['araba','Toros Sedan',150000,'araba','#2266b8',2012,193400,'Benzin',8],['hatch','Karanfil Hatchback',260000,'araba','#1f7a4d',2015,142000,'Dizel',3],['suv','Ağrı SUV',800000,'araba','#8d1f2d',2018,96000,'Dizel',4],['spor','Şimşek Coupe',2500000,'araba','#e0341e',2023,12400,'Benzin',2],
+['ev','Bahçeli ev',600000,'ev','#f3d9a4',0,95,'2+1',5],['ev2','Site dairesi',1400000,'ev','#d9e4ee',0,130,'3+1',3],['villa','Havuzlu villa',6000000,'ev','#fff1d6',0,320,'5+2',2]];
+const ask=x=>Math.round(x[2]*(1-x[8]/100));
+const wheel=(x,r=9)=>`<circle cx="${x}" cy="54" r="${r+2}" fill="#15171c"/><circle cx="${x}" cy="54" r="${r-2}" fill="url(#metal)"/><path d="M${x-r+2} 54H${x+r-2}M${x} ${56-r}V${52+r}" stroke="#59606b" stroke-width="1.5"/><circle cx="${x}" cy="54" r="2" fill="#30343b"/>`;
+const car=(body,glass)=>c=>`<ellipse cx="48" cy="63" rx="45" ry="4" opacity=".35"/><path d="${body}" fill="${c}"/><path d="${body}" fill="url(#shine)"/><path d="${glass}" fill="url(#glass)" stroke="#1b1e25" stroke-width="1.2"/><path d="M47 36V52M12 47H84" stroke="#000" opacity=".25" fill="none"/><path d="M84 40l7 2v5h-8z" fill="#fff3ac"/><path d="M5 40h6v5H5z" fill="#ff4a3d"/><path d="M51 39h6" stroke="#fff" stroke-width="2"/>${wheel(24)}${wheel(72)}`;
+const ART={
+araba:car('M4 52V41Q6 37 20 35L32 23Q35 21 40 21H58Q63 21 67 25L76 35Q91 37 92 43V52Z','M25 35L34 25H46V35ZM49 25H60L70 35H49Z'),
+hatch:car('M8 52V36L18 22Q20 20 25 20H56Q61 20 65 24L75 35Q90 37 91 43V52Z','M16 34L22 24H44V34ZM48 24H59L69 34H48Z'),
+suv:car('M5 53V30Q6 17 15 16H62Q66 16 69 20L77 32Q91 34 92 40V53Z','M12 31V21H30V31ZM34 21H48V31H34ZM52 21H62L70 31H52Z'),
+spor:car('M3 52V44Q8 38 26 37L41 27Q48 24 58 27L72 37Q92 40 93 47V52Z','M34 37L44 30H51V37ZM55 30Q61 30 66 37H55Z'),
+moto:c=>`<ellipse cx="48" cy="63" rx="40" ry="4" opacity=".35"/>${wheel(22,11)}${wheel(74,11)}<path d="M22 54L40 44H60L74 54" stroke="#8a929e" stroke-width="4" fill="none"/><path d="M26 34L42 36Q50 24 62 28L68 38L58 48H40Z" fill="${c}"/><path d="M26 34L42 36Q50 24 62 28L68 38L58 48H40Z" fill="url(#shine)"/><path d="M22 32H44L40 38H30Z" fill="#17191f"/><path d="M62 28L74 54M58 20H70" stroke="#2a2e36" stroke-width="4" fill="none"/><circle cx="67" cy="29" r="4" fill="#fff3ac"/><rect x="42" y="42" width="16" height="10" rx="3" fill="url(#metal)"/>`,
+ev:c=>`<rect x="18" y="30" width="60" height="32" fill="${c}"/><path d="M10 32L48 8L86 32Z" fill="#a8432f"/><path d="M48 8L86 32H74L42 12Z" fill="#000" opacity=".18"/><rect x="43" y="43" width="12" height="19" rx="1" fill="#6b4226"/>${[25,62].map(x=>`<rect x="${x}" y="39" width="12" height="12" fill="url(#lamp)" stroke="#fff" stroke-width="1.5"/><path d="M${x+6} 39v12M${x} 45h12" stroke="#fff"/>`).join('')}<circle cx="12" cy="56" r="7" fill="#3f8a4a"/><circle cx="85" cy="55" r="8" fill="#347a40"/>`,
+ev2:c=>`<rect x="24" y="8" width="48" height="54" fill="${c}"/><rect x="60" y="8" width="12" height="54" opacity=".15"/><rect x="21" y="5" width="54" height="5" fill="#56616f"/>${[14,26,38].map(y=>[30,44,58].map(x=>`<rect x="${x}" y="${y}" width="9" height="8" fill="url(#${(x+y)%3?'glass':'lamp'})"/>`).join('')).join('')}<rect x="42" y="50" width="12" height="12" fill="#37404c"/>`,
+villa:c=>`<rect x="14" y="34" width="70" height="24" fill="${c}"/><rect x="30" y="14" width="46" height="21" fill="${c}"/><rect x="26" y="11" width="54" height="4" fill="#4a3b33"/><rect x="10" y="32" width="78" height="4" fill="#4a3b33"/>${[[34,18,18],[55,18,17],[19,39,22],[47,39,14],[65,39,15]].map(([x,y,w])=>`<rect x="${x}" y="${y}" width="${w}" height="14" fill="url(#lamp)" stroke="#5d4a3e"/>`).join('')}<rect x="8" y="58" width="56" height="8" rx="3" fill="#35b6e0"/>`};
+const EMO={tavuk:'🐔',keci:'🐐',inek:'🐄'};
+const IND={odun:[0,1,2,3,4,5].map(n=>`<rect x="${14+(n%3)*22+(n>2?11:0)}" y="${n>2?38:50}" width="22" height="12" rx="6" fill="#8a5a2b"/><circle cx="${20+(n%3)*22+(n>2?11:0)}" cy="${n>2?44:56}" r="5" fill="#e0b87a"/>`).join('')+'<path d="M8 34L16 14L24 34ZM76 34L84 12L92 34Z" fill="#2f6b3c"/>',
+fabrika:'<path d="M10 62V32L30 42V32L50 42V32L70 42H86V62Z" fill="#b8553d"/><path d="M70 42V10h8v32M80 42V18h7v24" fill="#6b7280"/><circle cx="72" cy="6" r="6" fill="#eee" opacity=".8"/><path d="M18 48h10v8H18zM38 48h10v8H38zM58 48h10v8H58z" fill="url(#lamp)"/>',
+maden:'<path d="M4 62L34 16L52 40L66 24L92 62Z" fill="#7b6a5a"/><path d="M38 62V48Q48 36 58 48V62Z" fill="#1c1712"/><circle cx="18" cy="56" r="6" fill="#f2c531"/><circle cx="74" cy="57" r="5" fill="#f2c531"/>'};
+const kind=i=>({moto2:'moto',ev:'ev',ev2:'ev2',villa:'villa',hatch:'hatch',suv:'suv',spor:'spor'})[i]||SHOP.find(a=>a[0]===i)[3];
+const pic=i=>IND[i]?`<svg class="pic" viewBox="0 0 96 68"><rect width="96" height="68" fill="url(#sky)"/><rect y="58" width="96" height="10" fill="#6da344"/>${IND[i]}</svg>`:`<svg class="pic" viewBox="0 0 96 68"><rect width="96" height="68" fill="url(#sky)"/><path d="M0 44h9V30h8v14h9V36h10v8h30V28h9v16h7V34h8v10h6v8H0Z" fill="#5b4a78" opacity=".45"/><rect y="52" width="96" height="16" fill="${EMO[i]?'#6da344':'#59606c'}"/>${EMO[i]?`<path d="M26 52V24L48 10L70 24V52Z" fill="#b5382c"/><rect x="39" y="32" width="18" height="20" fill="#5a2a20"/><text x="48" y="62" font-size="30" text-anchor="middle">${EMO[i]}</text>`:ART[kind(i)](SHOP.find(a=>a[0]===i)[4])}</svg>`;
+let cat='arac',q='';
+const ad=x=>`<div class="ad">${pic(x[0])}<div><b>${x[1]}</b><small>${x[3]=='ev'?x[6]+' m², '+x[7]:x[5]+', '+x[6].toLocaleString('tr')+' km, '+x[7]}${P.own[x[0]]?', sende '+P.own[x[0]]:''}</small><span class="fiyat">${f(ask(x))}</span> <span class="alt">%${x[8]} altında</span><br>${btn('Al',`buy('${x[0]}')`)} ${P.own[x[0]]?btn('Sat',`sell('${x[0]}')`):''}</div></div>`;
+function ads(){const l=$('ads');if(l)l.innerHTML=SHOP.filter(x=>(x[3]=='ev')==(cat=='ev')&&x[1].toLocaleLowerCase('tr').includes(q.toLocaleLowerCase('tr'))).map(ad).join('')||'Aramana uyan ilan yok.'}
+const CITY='Adana,Adıyaman,Afyonkarahisar,Ağrı,Amasya,Ankara,Antalya,Artvin,Aydın,Balıkesir,Bilecik,Bingöl,Bitlis,Bolu,Burdur,Bursa,Çanakkale,Çankırı,Çorum,Denizli,Diyarbakır,Edirne,Elazığ,Erzincan,Erzurum,Eskişehir,Gaziantep,Giresun,Gümüşhane,Hakkari,Hatay,Isparta,Mersin,İstanbul,İzmir,Kars,Kastamonu,Kayseri,Kırklareli,Kırşehir,Kocaeli,Konya,Kütahya,Malatya,Manisa,Kahramanmaraş,Mardin,Muğla,Muş,Nevşehir,Niğde,Ordu,Rize,Sakarya,Samsun,Siirt,Sinop,Sivas,Tekirdağ,Tokat,Trabzon,Tunceli,Şanlıurfa,Uşak,Van,Yozgat,Zonguldak,Aksaray,Bayburt,Karaman,Kırıkkale,Batman,Şırnak,Bartın,Ardahan,Iğdır,Yalova,Karabük,Kilis,Osmaniye,Düzce'.split(',');
+const BIG={'İstanbul':2,'Ankara':1.7,'İzmir':1.6,'Bursa':1.4,'Antalya':1.4};
+const MAL=[['ekmek','🍞 Ekmek',8,12,20],['sut','🥛 Süt',30,42,8],['meyve','🍎 Meyve',45,65,6],['tel','📱 Telefon',8000,10400,.1]];
+function dukkan(){const D=P.shop;if(!D)return;const now=Date.now(),dk=(now-D.t)/6e4,h=BIG[D.city]||1;MAL.forEach(m=>{const n=Math.min(D.stok[m[0]]||0,m[4]*h*dk);D.stok[m[0]]=(D.stok[m[0]]||0)-n;D.kasa+=n*m[3]});D.t=now}
+function openShop(){if(P.m<5000)return alert('5.000 ₺ gerekiyor');P.m-=5000;P.shop={city:$('city').value,stok:{},kasa:0,t:Date.now()};save();show('market')}
+function mal(id){const x=MAL.find(m=>m[0]==id),n=id=='tel'?1:100,c=x[2]*n;if(P.m<c)return alert('Paran yetmiyor');dukkan();P.m-=c;P.shop.stok[id]=(P.shop.stok[id]||0)+n;save();show('market')}
+function kasa(){dukkan();P.m+=P.shop.kasa;P.shop.kasa=0;save();show('market')}
+function marketView(){if(!P.shop)return `<h2>Marketini aç</h2><p>Şehrini seç. Büyük şehirde mallar daha hızlı satılır. Açılış 5.000 ₺.</p><select id="city">${CITY.map(c=>`<option>${c}</option>`).join('')}</select>${btn('Marketi aç','openShop()')}`;dukkan();return `<div class="stall"><b>${esc(P.shop.city)} Marketi</b></div>${row(`Kasada<br><span class="fiyat">${f(P.shop.kasa)}</span>`,btn('Kasayı topla','kasa()'))}`+MAL.map(m=>{const n=m[0]=='tel'?1:100;return row(`${m[1]}<br><small>Rafta ${Math.floor(P.shop.stok[m[0]]||0)}, satış fiyatı ${f(m[3])}</small>`,btn(`${n} adet ${f(m[2]*n)}`,`mal('${m[0]}')`))}).join('')}
+const GOREV=[['İlk hayvanını al',3000,()=>P.own.tavuk||P.own.keci||P.own.inek],['Marketini aç',5000,()=>P.shop],['Bankaya para yatır',2000,()=>P.bank>=1000],['Bir araç al',10000,()=>SHOP.some(x=>x[3]!='ev'&&P.own[x[0]])],['Bir ev al',50000,()=>SHOP.some(x=>x[3]=='ev'&&P.own[x[0]])]];
+function odul(i){P.done=P.done||[];const g=GOREV[i];if(P.done.includes(i)||!g[2]())return;P.done.push(i);P.m+=g[1];save();show('gorev')}
+const gorevView=()=>'<h2>Görevler</h2>'+GOREV.map((g,i)=>row(`${g[0]}<br><small>Ödül ${f(g[1])}</small>`,(P.done||[]).includes(i)?'✅':g[2]()?btn('Ödülü al',`odul(${i})`):'⏳')).join('');
+const level=()=>Math.max(1,Math.floor(Math.log2(Math.max(wealth(),15000)/15000))+1);
+let admin=false,sending=false;
+async function gifts(){const {data,error}=await db.rpc('take_gifts');if(!error&&Number(data)){P.m=Math.max(0,P.m+Number(data));save()}}
+async function social(){db.rpc('ping').then(()=>{});const r=await db.rpc('is_admin');admin=r.data===true;if(admin&&tab=='ana')show('ana');gifts()}
+const sendView=()=>`<h2>Para gönder</h2>${row('Cüzdanın',`<b>${f(P.m)}</b>`)}<input id="to" placeholder="Kullanıcı adı"><input id="sum" type="number" inputmode="numeric" placeholder="Miktar">${btn('Gönder','sendMoney()')}<p id="res"></p>`;
+async function sendMoney(){const dst=$('to').value.trim().toLowerCase(),amt=Math.floor(+$('sum').value);if(sending)return;if(!dst||!(amt>0)||amt>P.m)return alert('Ad ve geçerli bir miktar yaz');if(!confirm(dst+' adlı oyuncuya '+f(amt)+' gönderilsin mi?'))return;sending=true;await save();const {data,error}=await db.rpc('send_money',{dst,amt});sending=false;
+ if(!error&&data=='ok'){P.m-=amt;save()}$('res').textContent=error?'Gönderilemedi. yonetici.sql çalıştırıldı mı?':data=='ok'?'Gönderildi ✅':data}
+async function adminView(){$('app').innerHTML=`<h2>Yönetici</h2><input id="au" placeholder="Kullanıcı adı"><input id="as" type="number" inputmode="numeric" placeholder="Miktar">${btn('Para ver','give(1)')} ${btn('Para sil','give(-1)')}<p id="res"></p><div id="list">Yükleniyor…</div>`;
+ const {data,error}=await db.rpc('admin_list');if($('list'))$('list').innerHTML=error?'Liste okunamadı':data.map(x=>row(`<b>${esc(x.username)}</b><br><small>Cüzdan ${f(x.money)}, servet ${f(x.wealth)}<br>IP ${esc(x.ip||'yok')}</small>`,btn('Seç',`$('au').value='${esc(x.username)}';scrollTo(0,0)`))).join('')}
+async function give(d){const dst=$('au').value.trim().toLowerCase(),v=Math.floor(+$('as').value);if(!dst||!(v>0))return alert('Ad ve miktar yaz');const {data,error}=await db.rpc('admin_gift',{dst,amt:d*v});$('res').textContent=error?'Hata: '+error.message:data=='ok'?'Tamam, birkaç saniyede işlenir ✅':data}
+function home(){const g=(k,c,t)=>`<g transform="${t}">${ART[k](c)}</g>`,palm=x=>`<path d="M${x} 128q6-40 0-68" stroke="#6b4a2f" stroke-width="5" fill="none"/><path d="M${x} 60q-20-12-30 4q16-6 30-4q-8-22-28-18q18 2 28 18q6-22 28-18q-20 4-28 18q18-8 30 6q-14-8-30-6z" fill="#1f6b45"/>`;
+return `<svg class="hero" viewBox="0 0 320 180"><rect width="320" height="180" fill="url(#sky)"/><circle cx="262" cy="56" r="22" fill="#ffe7a3"/><path d="M180 110V70h16v40V52h14v58V80h20V62h12v48V74h22v36V58h16v52V86h40v24Z" fill="#5b4a78" opacity=".55"/><rect y="118" width="320" height="62" fill="#4b515d"/>${g('villa','#f7e6c8','translate(4 0) scale(2)')}${palm(22)}${palm(300)}${g('suv','#1d2129','translate(108 82) scale(1.25)')}${g('spor','#e0341e','translate(196 96) scale(1.2)')}<text x="308" y="26" text-anchor="end" font-size="19" font-weight="800" fill="#fff" stroke="#3a2350" stroke-width="4" paint-order="stroke">Mahalle İmparatorluğu</text></svg><div class="lvl"><b>${esc(me)}</b><span>Seviye ${level()}</span><span>Servet ${f(wealth())}</span></div><div class="tiles">${[['market','Marketim','','🏪'],['gorev','Görevler','','🎯'],['gonder','Para gönder','','💸'],...(admin?[['yonetici','Yönetici','','🛡️']]:[]),['pazar','Araçlar',"cat='arac';",'araba'],['pazar','Evler',"cat='ev';",'villa'],['ciftlik','Çiftlik ve sanayi','','inek'],['banka','Banka','','🏦'],['sohbet','Sohbet','','💬'],['servet','Servet','','🏆'],['ayarlar','Ayarlar','','⚙️']].map(([k,t,pre,art])=>`<button onclick="${pre}show('${k}')">${/^[a-z]/.test(art)?pic(art):`<i>${art}</i>`}<b>${t}</b></button>`).join('')}</div>`}
+const card=(i,t)=>`<span class="item">${pic(i)}<span>${t}</span></span>`;
+let db,uid,me,P,tab='ana',timer,chatT;
+const row=(a,b)=>`<div class="r"><span>${a}</span>${b}</div>`,btn=(t,a)=>`<button onclick="${a}">${t}</button>`;
+function login(reg){$('nav').hidden=true;$('app').innerHTML=`<div style="text-align:right">${btn(reg?'Giriş yap':'Kayıt ol',`login(${!reg})`)}</div><h2>${reg?'Kayıt ol':'Giriş yap'}</h2><input id="u" placeholder="Kullanıcı adı"><input id="p" type="password" placeholder="Şifre (en az 6)">${btn(reg?'Hesap oluştur':'Giriş yap',`auth(${reg})`)}<p id="err"></p>`}
+async function auth(reg){const u=$('u').value.trim().toLowerCase(),password=$('p').value;
+ if(!/^[a-z0-9_]{3,16}$/.test(u))return $('err').textContent='Kullanıcı adı 3-16 karakter: İngilizce harf, rakam, _';
+ const c={email:u+'@mahalle.game',password};
+ const {data,error}=await(reg?db.auth.signUp(c):db.auth.signInWithPassword(c));
+ if(error||!data.session)return $('err').textContent=(reg?'Kayıt olmadı: ':'Giriş olmadı: ')+(error?error.message:'Supabase’de Confirm email kapalı olmalı.');
+ start(data.session.user)}
+async function start(user){uid=user.id;me=user.email.split('@')[0];
+ let {data,error}=await db.from('players').select('data').eq('id',uid).maybeSingle();
+ if(error)return $('app').textContent='Veri okunamadı. kurulum.sql çalıştırıldı mı? '+error.message;
+ if(data)P=data.data;else{P={m:15000,bank:0,bt:Date.now(),ft:Date.now(),own:{},sales:[],tut:0};
+  const r=await db.from('players').insert({id:uid,username:me,data:P,wealth:15000});if(r.error)return $('app').textContent=r.error.message}
+ clearInterval(timer);timer=setInterval(tick,5000);tick();social();nav();P.tut?show(tab):tutorial()}
+function tutorial(){$('app').innerHTML=`<h2>Hoş geldin, ${esc(me)}!</h2>${['15.000 ₺ ile başlıyorsun.','Çiftlikten hayvan al; dakika başına para kazandırır.','Paranı bankaya koy; yatırdığın her 5.000 ₺ saniyede 1 ₺ kazandırır.','Pazardan motosiklet, araba, ev al. Satışa koyarsan 5 dakika sonra botlar alır.','Sohbette küfür edene 5 dakika ceza.'].map((t,i)=>row(i+1+'. '+t,'')).join('')}${btn('Oyuna başla','P.tut=1;save();show(tab)')}`}
+function nav(){$('nav').hidden=false;$('nav').innerHTML=[['ana','Ana'],['ciftlik','Çiftlik'],['pazar','Pazar'],['banka','Banka'],['sohbet','Sohbet'],['servet','Servet']].map(([k,t])=>`<button class="${k==tab?'on':''}" onclick="show('${k}')">${t}</button>`).join('')}
+const perSec=()=>FARM.reduce((s,a)=>s+a[3]*(P.own[a[0]]||0),0);
+const pending=()=>(P.stock||0)+perSec()*(Date.now()-P.ft)/6e4;
+const base=i=>SHOP.find(x=>x[0]==i)[2];
+const wealth=()=>P.m+P.bank+[...FARM,...SHOP].reduce((s,a)=>s+a[2]*(P.own[a[0]]||0),0)+P.sales.reduce((s,x)=>s+base(x.i),0)+(P.claims||[]).reduce((s,c)=>s+(c.done?0:c.p),0)+(P.shop?P.shop.kasa+MAL.reduce((s,m)=>s+m[2]*(P.shop.stok[m[0]]||0),0):0);
+let others=[],busy=false;
+async function load(){const {data,error}=await db.from('players').select('username,data');if(error||!data)return false;others=data;return true}
+function winner(k){let w=null;others.forEach(o=>(o.data.claims||[]).forEach(c=>{if(c.k===k&&(!w||c.t<w.t||(c.t===w.t&&o.username<w.u)))w={t:c.t,u:o.username}}));return w&&w.u}
+async function settle(){if(busy)return;const now=Date.now();
+ if(!P.sales.some(x=>now-x.t>=3e5)&&!P.claims.some(c=>!c.done&&now-c.t>=3000))return;
+ busy=true;
+ if(await load()){
+  P.claims=P.claims.filter(c=>{if(c.done||now-c.t<3000)return true;
+   if(winner(c.k)===me){P.own[c.i]=(P.own[c.i]||0)+1;c.done=1;return true}
+   P.m+=c.p;return false});
+  P.sales=P.sales.filter(x=>{if(now-x.t<3e5)return true;
+   P.m+=winner(me+':'+x.t)?x.p:Math.min(x.p,Math.round(base(x.i)*.9));
+   return false});
+  await save()}
+ busy=false}
+const kr=(n,d)=>n.toLocaleString('tr',{minimumFractionDigits:d,maximumFractionDigits:d})+' ₺';
+function accrue(){const now=Date.now();P.ana=Math.min(P.ana??P.bank,P.bank);P.bank+=P.ana*Math.min((now-P.bt)/1e3,2592000)/5000;P.bt=now}
+setInterval(()=>{if(!P)return;accrue();const bk=$('bek');if(bk)bk.textContent=f(pending());$('top').textContent=f(P.m);const fb=$('fb');if(fb)fb.textContent=f(P.m);const b=$('bal'),p=$('ps');if(tab=='banka'&&b&&p){b.textContent=kr(P.bank,2);p.textContent='+'+kr((P.ana??P.bank)/5000,4)}},1000);
+function tick(){const now=Date.now();P.claims=P.claims||[];accrue();
+ save();settle();gifts();if(P.tut&&(tab=='ciftlik'||tab=='pazar'))show(tab)}
+function market(){const now=Date.now(),list=[];
+ others.forEach(o=>{if(o.username===me)return;(o.data.sales||[]).forEach(x=>{const item=SHOP.find(a=>a[0]===x.i),k=o.username+':'+Number(x.t);
+  if(item&&x.p>0&&now-x.t<27e4&&!winner(k))list.push(row(card(x.i,`${item[1]}<br>${esc(o.username)}: ${f(x.p)}`),btn('Satın al',`take('${esc(k)}')`)))})});
+ return list.join('')||'Şu an başka oyuncunun ilanı yok.'}
+async function take(k){if(!await load())return alert('Bağlantı yok');const [u,t]=k.split(':'),o=others.find(a=>a.username===u),x=o&&(o.data.sales||[]).find(a=>a.t==t);
+ if(!x||Date.now()-x.t>=27e4||winner(k))return alert('Bu ilan kapanmış');
+ const p=Number(x.p);if(!(p>0)||!SHOP.some(a=>a[0]===x.i)||P.m<p)return alert('Paran yetmiyor');
+ P.m-=p;P.claims.push({k,i:x.i,p,t:Date.now()});await save();alert('İstek gönderildi, birkaç saniyede sonuçlanır.');show('pazar')}
+async function save(){$('top').textContent=f(P.m);const {error}=await db.from('players').update({data:P,wealth:Math.floor(wealth())}).eq('id',uid);if(error)$('top').textContent='Kaydedilemedi'}
+function show(t){tab=t;$('back').hidden=t=='ana';clearInterval(chatT);nav();$('top').textContent=f(P.m);const a=$('app');
+ if(t=='ciftlik')a.innerHTML=`<h2>Çiftlik</h2>${row('Bakiyen',`<b id="fb">${f(P.m)}</b>`)}${row(`Biriken: <b id="bek">${f(pending())}</b><br>Dakikada +${f(perSec())}. Topla’ya basınca hesabına geçer.`,btn('Topla','collect()'))}`+FARM.slice(0,3).map(x=>row(card(x[0],`${x[1]} (${P.own[x[0]]||0})<br>${f(x[2])}, dakikada ${f(x[3])}`),btn('Al',`buy('${x[0]}')`))).join('')+'<h2>İşletmeler</h2>'+FARM.slice(3).map(x=>row(card(x[0],`${x[1]} (${P.own[x[0]]||0})<br>${f(x[2])}, dakikada ${f(x[3])}`),btn('Al',`buy('${x[0]}')`))).join('');
+ if(t=='ana')a.innerHTML=home();
+ if(t=='gonder')a.innerHTML=sendView();
+ if(t=='yonetici')adminView();
+ if(t=='market')a.innerHTML=marketView();
+ if(t=='gorev')a.innerHTML=gorevView();
+ if(t=='ayarlar')a.innerHTML=`<h2>Ayarlar</h2>${row('Hesap',`<b>${esc(me)}</b>`)}<p>Başka hesaba geçmek için çıkış yap. Aynı kullanıcı adı ve şifreyle her telefondan girebilirsin.</p>${btn('Çıkış yap','out()')}`;
+ if(t=='pazar'){const draw=()=>{if(document.activeElement&&document.activeElement.tagName=='INPUT')return ads();a.innerHTML=`${btn('Araçlar',"cat='arac';show('pazar')")} ${btn('Evler',"cat='ev';show('pazar')")}<input id="q" placeholder="Model ara" value="${esc(q)}" oninput="q=this.value;ads()"><div id="ads"></div><h2>Garajım</h2><small>5 dakikada oyuncu almazsa botlar alır; en çok değerinin %90’ını öder.</small>${garage()}<h2>Oyuncu ilanları</h2>${market()}<h2>Senin ilanların</h2>${P.sales.map(s=>row(card(s.i,`${SHOP.find(x=>x[0]==s.i)[1]}<br>${f(s.p)}`),`${Math.max(0,Math.ceil((3e5-(Date.now()-s.t))/6e4))} dk`)).join('')||'İlanın yok.'}`;ads()};draw();load().then(()=>{if(tab=='pazar')draw()})}
+ if(t=='banka')a.innerHTML=`<h2>Banka</h2>${row('Bakiye',`<b id="bal">${kr(P.bank,2)}</b>`)}${row('Her saniye gelen faiz',`<b id="ps">+${kr((P.ana??P.bank)/5000,4)}</b>`)}${row('Faiz','<b>Yatırdığın her 5.000 ₺ saniyede 1 ₺</b>')}<input id="amt" type="number" inputmode="numeric" placeholder="Miktar">${btn('Yatır','bank(1)')} ${btn('Çek','bank(-1)')}`;
+ if(t=='sohbet'){a.innerHTML=`<div id="msgs"></div><input id="txt" maxlength="200" placeholder="Mesaj yaz" onkeydown="if(event.key=='Enter')send()">${btn('Gönder','send()')} <span id="warn"></span>`;chat();chatT=setInterval(chat,2000)}
+ if(t=='servet')rich()}
+function buy(id){const x=[...FARM,...SHOP].find(a=>a[0]==id);const farm=FARM.includes(x),c=farm?x[2]:ask(x);if(P.m<c)return alert('Paran yetmiyor');if(farm){P.stock=pending();P.ft=Date.now()}P.m-=c;P.own[id]=(P.own[id]||0)+1;save();show(tab)}
+function collect(){P.m+=pending();P.stock=0;P.ft=Date.now();save();show(tab)}
+function sell(id){if(!P.own[id])return;const el=$('p_'+id),p=Math.floor(el&&el.value?+el.value:base(id)*.9);if(!(p>0))return alert('Fiyat yaz');P.own[id]--;P.sales.push({i:id,p,t:Date.now()});save();document.activeElement&&document.activeElement.blur&&document.activeElement.blur();show('pazar')}
+const garage=()=>SHOP.filter(x=>P.own[x[0]]>0).map(x=>row(card(x[0],`${x[1]} (${P.own[x[0]]})<br><input id="p_${x[0]}" type="number" inputmode="numeric" value="${Math.round(base(x[0])*.9)}">`),btn('Sat',`sell('${x[0]}')`))).join('')||'Garajın boş.';
+function bank(d){const v=Math.floor(+$('amt').value);if(!(v>0)||v>(d>0?P.m:P.bank))return alert('Geçerli bir miktar yaz');accrue();P.m-=d*v;P.bank+=d*v;P.ana=d>0?P.ana+v:Math.min(P.ana,P.bank);save();show('banka')}
+async function chat(){const {data}=await db.from('messages').select('*').order('id',{ascending:false}).limit(40),m=$('msgs');if(!data||!m)return;m.innerHTML=data.reverse().map(x=>`<p><b>${esc(x.username)}:</b> ${esc(x.body)}</p>`).join('');m.scrollTop=m.scrollHeight}
+async function send(){const i=$('txt'),t=i.value.trim();if(!t)return;i.value='';const {data,error}=await db.rpc('send_msg',{t});$('warn').textContent=error?'Gönderilemedi':data=='ban'?'Küfür cezası: 5 dakika yazamazsın':'';chat()}
+async function rich(){const a=$('app');a.innerHTML=`<h2>Servet</h2>${row('Senin servetin',`<b>${f(wealth())}</b>`)}<h2>En zenginler</h2><div id="list">Yükleniyor…</div>`;
+ const {data}=await db.from('players').select('username,wealth').order('wealth',{ascending:false}).limit(10);if($('list'))$('list').innerHTML=(data||[]).map((x,i)=>row(i+1+'. '+esc(x.username),f(x.wealth))).join('')}
+async function out(){clearInterval(timer);clearInterval(chatT);await save();await db.auth.signOut({scope:'local'});location.reload()}
+(async()=>{if(!window.supabase||KEY.startsWith('ANON'))return $('app').textContent='Kurulum eksik: Supabase anahtarı eklenmemiş ya da internet yok.';
+ db=supabase.createClient(URL_,KEY);const {data}=await db.auth.getSession();data.session?start(data.session.user):login(false)})();
+</script></html>
